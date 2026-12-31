@@ -1,5 +1,6 @@
 # Bioshock(2007) 60fps Physics
 60fps Physics mod for BioShock (2007) **made with AI**.
+Tested and working on the Steam and GOG versions.
 
 ## INSTRUCTIONS
 
